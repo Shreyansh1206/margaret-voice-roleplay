@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practise with Margaret</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Practise with Margaret</h1>
+    <button id="stop" class="quiet" hidden>I need to stop</button>
+  </header>
+
+  <section id="intro">
+    <p>Margaret is 82 and lives in an aged care home. She has mild memory loss, and she doesn't want a shower today. You are the student carer who has come to help.</p>
+    <p>Talk to her as you would to a real resident. She doesn't have to say yes. What matters is how you treat her. You'll get short feedback at the end.</p>
+    <p class="small">Margaret is fictional and voiced by AI. Your recordings are sent to Google's Gemini service, where people may review them, so don't share personal details about yourself or anyone else. This app keeps nothing after the session.</p>
+    <button id="start">Meet Margaret</button>
+  </section>
+
+  <section id="practice" hidden>
+    <div id="log" role="log" aria-live="polite"></div>
+    <div id="controls">
+      <button id="talk">Speak</button>
+      <button id="finish" class="quiet">Finish and get feedback</button>
+      <p id="status" role="status"></p>
+    </div>
+    <div id="checkin" hidden>
+      <button id="resume">I'm fine, carry on</button>
+      <button id="stop2" class="quiet">Stop here</button>
+    </div>
+    <label class="small"><input type="checkbox" id="showNotes"> Trainer view: show what the app noticed</label>
+  </section>
+
+  <section id="stopped" hidden>
+    <h2>The role-play has stopped</h2>
+    <p id="stopText"></p>
+    <p>If you or someone else is in danger, call <strong>000</strong>. In Australia you can also talk to Lifeline at any hour on <strong>13 11 14</strong>.</p>
+  </section>
+
+  <section id="feedback" hidden>
+    <h2>Your feedback</h2>
+    <p id="summary"></p>
+    <div id="areas"></div>
+    <p class="small">Written by AI from this one conversation, so it can be wrong. Talk it over with your trainer.</p>
+    <button id="again">Practise again</button>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+:root { --ink: #2b2a33; --soft: #64616e; --page: #f6f4f8; --card: #fff; --line: #dcd8e3; --main: #5b3f86; --alert: #a3262a; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.0625rem/1.55 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3rem; margin-bottom: 1rem; }
+h1 { font-size: 1.5rem; margin: 0; }
+h2 { font-size: 1.25rem; margin: 0 0 .5rem; }
+h3 { font-size: 1.0625rem; margin: 0 0 .25rem; }
+.small { font-size: .9rem; color: var(--soft); }
+button { font: inherit; font-weight: 600; padding: .7rem 1.25rem; border: 2px solid var(--main); border-radius: .5rem; background: var(--main); color: #fff; cursor: pointer; }
+button.quiet { background: transparent; color: var(--main); }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible { outline: 3px solid #e0a100; outline-offset: 2px; }
+#log { height: 24rem; max-height: 55vh; overflow-y: auto; padding: 1rem; background: var(--card); border: 1px solid var(--line); border-radius: .5rem; }
+.line { max-width: 85%; margin: 0 0 .9rem; }
+.line b { display: block; font-size: .85rem; color: var(--soft); }
+.line.you { margin-left: auto; text-align: right; }
+.line.app { max-width: none; color: var(--alert); }
+.note { margin: -.5rem 0 .9rem; font-size: .85rem; color: var(--soft); text-align: right; display: none; }
+.notes .note { display: block; }
+#controls, #checkin { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin: 1rem 0; }
+#status { flex-basis: 100%; margin: 0; min-height: 1.6em; color: var(--soft); }
+#status.error { color: var(--alert); }
+#talk { min-width: 11rem; }
+#talk.recording { background: var(--alert); border-color: var(--alert); }
+#areas > div { background: var(--card); border: 1px solid var(--line); border-radius: .5rem; padding: 1rem; margin-bottom: .75rem; }
+#areas p { margin: .25rem 0; }
+#areas .quote { color: var(--soft); font-style: italic; }
