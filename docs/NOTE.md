@@ -18,19 +18,19 @@
 - Margaret is one scripted personality, not a picture of everyone with memory loss.
 - **It runs on Gemini's free tier, so limits can affect the experience.** In a six-turn test, replies took 4 to 22 seconds before the voice was added, and some calls failed and had to be repeated. When the voice limit is reached, a backup voice takes over.
 - The student cannot interrupt naturally. The app is in English only and has no login.
-- It has been tested only with a few scripted conversations spoken by an AI voice, not with students.
+- It has been tested only with a few scripted conversations, using an AI voice and my own recorded voice, not with students.
 
 ## Cost per session
 
-Based on one six-turn test, at Gemini's paid prices from 1 January 2027:
+Measured in the four-turn session shown in the demo video, at Gemini's paid prices from 1 January 2027:
 
 | Part | Tokens (in / out) | US$ |
 |---|---|---|
-| Listening, replies and feedback (3.5 Flash-Lite), measured | 9,123 / 3,446 | 0.011 |
-| Margaret's voice (3.8 Flash TTS), estimated: 7 lines of 10 seconds | 420 / 1,750 | 0.032 |
-| **Total** | | **about 0.04** |
+| Listening, replies and feedback (3.5 Flash-Lite) | 5,240 / 2,154 | 0.007 |
+| Margaret's voice (3.8 Flash TTS), 5 lines | 177 / 1,428 | 0.026 |
+| **Total** | | **about 0.03** |
 
-Most of the cost is the voice. The free tier allowed only 10 requests a day to the main voice model when tested, so it suits a demo and not a class. Real students should use the paid tier, where Google says it does not use the content to improve its products.
+Longer sessions cost more, at very roughly one cent a turn. Most of the cost is the voice. The free tier allowed only 10 requests a day to the main voice model when tested, so it suits a demo and not a class. Real students should use the paid tier, where Google says it does not use the content to improve its products.
 
 ## Next steps
 
